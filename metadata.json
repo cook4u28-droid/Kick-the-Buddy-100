@@ -1,0 +1,6 @@
+{
+  "name": "Buddy World 100",
+  "description": "Kick the Buddy meets Super Mario in a 100-level 3D side-scrolling platformer with 1-5 player co-op, power-ups, monsters, high scores, and synthesized arcade audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
